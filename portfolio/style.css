@@ -1,0 +1,582 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+:root{
+  --bgColor: white;
+  --textColor: rgb(33, 30, 30);
+  --bluColor: blue;
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+body{
+  background-color: var(--bgColor);
+  color: var(--textColor);
+}
+
+nav {
+  border-bottom: 1px solid var(--textColor);
+  position: sticky;
+  top: 0;
+  background: var(--bgColor);
+  display: flex;
+  justify-content: space-between;
+  z-index: 100;
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+}
+nav ul li {
+  list-style: none;
+  margin: 1rem;
+  font-size: x-large;
+  font-weight: 500;
+  font-style: normal;
+  cursor: pointer;
+}
+nav ul li a{
+  text-decoration: none;
+  color: var(--textColor);
+}
+.modeBtn {
+  display: flex;
+  margin: 1vh 4vw 1vh 0;
+}
+.modeBtn p {
+  margin-top: 2vh;
+}
+.modeBtn button {
+  border: 1px solid blue;
+  color: blue;
+  border-radius: 30px;
+  font-size: large;
+  padding: 9px;
+}
+.modeBtn button:hover {
+  background-color: var(--bluColor);
+  color: var(--bgColor);
+}
+
+.home {
+  background-color: var(--bgColor);
+  display: flex;
+}
+.home .content {
+  max-width: 60vw;
+  padding: 120px 10px;
+  min-height: 43vh;
+}
+.home .picture {
+  border-radius: 50px;
+  max-width: 30vw;
+  max-height: 60vh;
+  padding: 100px 30px 5px 5px;
+}
+.home img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50px;
+}
+
+.about {
+  padding: 120px 80px;
+}
+.about h1 {
+  margin-left: 10vw;
+  text-decoration: underline;
+}
+.about p {
+  margin: 4vh 0vw 0 25vw;
+  max-width: 60vw;
+}
+
+.skill-section {
+  padding: 0px 80px;
+}
+.skill-section h1 {
+  margin-left: 10vw;
+  text-decoration: underline;
+}
+.skill-section p {
+  margin: 4vh 0vw 0 25vw;
+  max-width: 60vw;
+}
+.skill-section .skills p {
+  margin: 9px 0 0 7px;
+}
+.skill-section .skills h2 {
+  width: 8vw;
+}
+
+.skill-section .skills .htm {
+  display: flex;
+  margin: 10vh 0 0 10vw;
+}
+.html {
+  border: 1px solid var(--textColor);
+  height: 10px;
+  width: 60vw;
+  margin: 2.5vh 0 0vw 5vw;
+}
+.htmlPercent {
+  background-color: blue;
+  width: 90%;
+  height: 10px;
+}
+
+.skill-section .skills .CSS-Section {
+  display: flex;
+  margin: 10vh 0 0 10vw;
+}
+.CSS {
+  border: 1px solid var(--textColor);
+  height: 10px;
+  width: 60vw;
+  margin: 2.5vh 0 0vw 5vw;
+}
+.cssPercent {
+  background-color: blue;
+  width: 80%;
+  height: 10px;
+}
+
+.skill-section .skills .bootstrap-Section {
+  display: flex;
+  margin: 10vh 0 0 10vw;
+}
+.bootstrap {
+  border: 1px solid var(--textColor);
+  height: 10px;
+  width: 60vw;
+  margin: 2.5vh 0 0vw 5vw;
+}
+.bootstrapPercent {
+  background-color: blue;
+  width: 80%;
+  height: 10px;
+}
+
+.skill-section .skills .tailwind-Section {
+  display: flex;
+  margin: 10vh 0 0 10vw;
+}
+.tailwind {
+  border: 1px solid var(--textColor);
+  height: 10px;
+  width: 60vw;
+  margin: 2.5vh 0 0vw 5vw;
+}
+.tailwindPercent {
+  background-color: blue;
+  width: 80%;
+  height: 10px;
+}
+
+.skill-section .skills .JS-Section {
+  display: flex;
+  margin: 10vh 0 0 10vw;
+}
+.JS {
+  border: 1px solid var(--textColor);
+  height: 10px;
+  width: 60vw;
+  margin: 2.5vh 0 0vw 5vw;
+}
+.jsPercent {
+  background-color: blue;
+  width: 70%;
+  height: 10px;
+}
+
+.skill-section .skills .react-Section {
+  display: flex;
+  margin: 10vh 0 0 10vw;
+}
+.react {
+  border: 1px solid var(--textColor);
+  height: 10px;
+  width: 60vw;
+  margin: 2.5vh 0 0vw 5vw;
+}
+.reactPercent {
+  background-color: blue;
+  width: 70%;
+  height: 10px;
+}
+
+.projects {
+  padding: 0px 80px;
+}
+.projects h1 {
+  margin: 10vh 0 0 10vw;
+  text-decoration: underline;
+}
+.projects .section1 {
+  display: flex;
+  margin: 8vh 0 5vh 10vw;
+}
+.projects .section1 .content {
+  max-width: 70%;
+}
+.projects .section1 .content p {
+  margin: 2vh 0;
+}
+.projects .section1 .content h2 {
+  text-align: center;
+}
+.projects .section1 .imageBox {
+  border: 2px solid var(--textColor);
+  border-radius: 20px;
+  height: 30vh;
+  width: 23vw;
+}
+.imageBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.projects .section2 {
+  display: flex;
+  margin: 8vh 0 5vh 10vw;
+}
+.projects .section2 .content {
+  max-width: 70%;
+}
+.projects .section2 .content p {
+  margin: 2vh 0 2vh 2vw;
+}
+.projects .section2 .content h2 {
+  text-align: center;
+}
+.projects .section2 .imageBox {
+  border: 2px solid var(--textColor);
+  border-radius: 20px;
+  height: 30vh;
+  width: 23vw;
+}
+.imageBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.projects .section3 {
+  display: flex;
+  margin: 8vh 0 5vh 10vw;
+}
+.projects .section3 .content {
+  max-width: 70%;
+}
+.projects .section3 .content p {
+  margin: 2vh 0;
+}
+.projects .section3 .content h2 {
+  text-align: center;
+}
+.projects .section3 .imageBox {
+  border: 2px solid var(--textColor);
+  border-radius: 20px;
+  height: 30vh;
+  width: 23vw;
+}
+.imageBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.projects .section4 {
+  display: flex;
+  margin: 8vh 0 5vh 10vw;
+}
+.projects .section4 .content {
+  max-width: 70%;
+}
+.projects .section4 .content p {
+  margin: 2vh 0 2vh 2vw;
+}
+.projects .section4 .content h2 {
+  text-align: center;
+}
+.projects .section4 .imageBox {
+  border: 2px solid var(--textColor);
+  border-radius: 20px;
+  height: 30vh;
+  width: 23vw;
+}
+.imageBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.contact {
+  padding: 40px 80px;
+  height: 90vh;
+}
+.contact h1 {
+  margin: 10vh 0 0 10vw;
+  text-decoration: underline;
+}
+.contact p {
+  margin: 4vh 0vw 0 25vw;
+  max-width: 60vw;
+}
+.contact .icons {
+  margin: 4vh 0vw 0 25vw;
+  display: flex;
+  justify-content: center;
+  border: 1px solid var(--textColor);
+  padding: 5px;
+}
+.contact .icons .imag {
+  border-radius: 100%;
+  height: 6.5vh;
+  width: 3vw;
+  margin-left: 40px;
+}
+.imag img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 300px;
+  cursor: pointer;
+}
+.resume button {
+  margin: 5vh 0vw 5vh 50vw;
+  padding: 10px;
+  background-color: var(--textColor);
+  color: var(--bgColor);
+  font-size: larger;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hamburger {
+  height: 40px;
+  width: 40px;
+  margin: 2vh 2vw 0 0;
+  cursor: pointer;
+  display: none;
+}
+.hamburger img {
+  height: 100%;
+  width: 100%;
+}
+
+.nav2 {
+  background-color: azure;
+  position: absolute;
+  width: 98.5vw;
+  display: none;
+  position: sticky;
+  top: 0;
+}
+.nav2 ul {
+  width: 100%;
+  text-align: center;
+}
+.nav2 ul li {
+  list-style: none;
+  border-bottom: 1px solid var(--textColor);
+  padding: 20px;
+  cursor: pointer;
+  font-size: medium;
+}
+.nav2 ul li:hover {
+  background-color: rgb(169, 180, 180);
+}
+.nav2 ul li a{
+  text-decoration: none;
+  color: var(--textColor);
+}
+
+.cross {
+  height: 30px;
+  width: 50px;
+  display: none;
+}
+.cross img{
+  height: 100%;
+  width: 100%;
+}
+
+@media only screen and (max-width: 1000px) {
+  nav ul li {
+    font-size: medium;
+    margin: 1vw;
+  }
+  .modeBtn button {
+    font-size: medium;
+    padding: 3px;
+  }
+  .home .content h1 {
+    font-size: large;
+  }
+  .home .content h2 {
+    font-size: large;
+  }
+  .home .content {
+    padding: 80px 10px;
+  }
+  .home .picture {
+    padding: 70px 30px 5px 5px;
+  }
+  .about h1 {
+    text-align: center;
+  }
+  .about p {
+    margin: auto;
+  }
+  .skill-section h1 {
+    text-align: center;
+  }
+  .skill-section p {
+    margin: auto;
+  }
+  .skill-section .skills h2 {
+    font-size: medium;
+  }
+  .projects h1 {
+    text-align: center;
+  }
+  .projects .imageBox {
+    margin: 20px 20px 0px 20px;
+    width: 40vw;
+  }
+  .contact h1 {
+    text-align: center;
+  }
+  .contact p {
+    margin: auto;
+  }
+  .contact .icons {
+    margin: auto;
+  }
+  .resume Button {
+    margin: 5vh 0vw 5vh 35vw;
+  }
+}
+
+@media only screen and (max-width: 635px) {
+  .hamburger {
+    display: block;
+  }
+  nav ul {
+    display: none;
+  }
+
+  .home {
+    display: block;
+  }
+  .home .content {
+    display: block;
+    margin: 0;
+  }
+  .home .content h1,h2{
+    font-size: medium;
+    display: block;
+    width: 230px;
+  }
+  .home .picture {
+    margin: 0 auto;
+    min-width: 50vw;
+    padding: 0;
+  }
+  .about h1 {
+    font-size: large;
+  }
+  .about p {
+    width: 500px;
+  }
+  .skill-section {
+    padding: 0;
+  }
+  .skill-section h1 {
+    font-size: large;
+    text-decoration: underline;
+  }
+  .skill-section p {
+    width: 500px;
+  }
+  .skill-section .skills p {
+    margin: 0px 0 0 7px;
+  }
+  .skill-section .skills h2 {
+    font-size: medium;
+  }
+  .html,
+  .CSS,
+  .JS,
+  .react,
+  .bootstrap,
+  .tailwind {
+    margin-left: 70px;
+    width: 200vw;
+  }
+  .projects {
+    padding: 0;
+  }
+  .projects h1,
+  h2 {
+    font-size: large;
+  }
+  .projects .section1,
+  .projects .section3 {
+    flex-direction: column;
+  }
+  .projects .section1 .content,
+  .projects .section3 .content {
+    margin: auto;
+  }
+  .projects .section1 .imageBox,
+  .projects .section3 .imageBox {
+    border: 2px solid var(--textColor);
+    border-radius: 20px;
+    margin: auto;
+    height: 30vh;
+    width: 200px;
+  }
+  .projects .section2,
+  .projects .section4 {
+    flex-direction: column-reverse;
+  }
+  .projects .section2 .content,
+  .projects .section4 .content {
+    margin: auto;
+  }
+  .projects .section2 .imageBox,
+  .projects .section4 .imageBox {
+    border: 2px solid var(--textColor);
+    border-radius: 20px;
+    margin: auto;
+    height: 30vh;
+    width: 200px;
+  }
+  .contact{
+    padding: 0;
+  }
+  .contact h1{
+    font-size: large;
+  }
+  .contact p {
+    margin: auto;
+}
+  .contact .icons{
+    margin: auto;
+    padding: 2px;
+  }
+  .contact .icons .imag {
+  border-radius: 100%;
+  height: 8.5vh;
+  width: 30px;
+  margin-left: 10px;
+}
+}

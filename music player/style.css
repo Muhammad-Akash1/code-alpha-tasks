@@ -1,0 +1,60 @@
+body{
+    background: black;
+}
+.container{
+    background-color: rgba(71, 59, 59, 0.574);
+    margin: auto;
+    width: 50vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    color: white;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+}
+.container h1{
+    text-align: center;
+}
+.container .imag{
+    height: 40vh;
+    width: 30vw;
+    border-radius: 100%;
+}
+.imag img{
+    height: 100%;
+    width: 100%;
+    background-size: contain;
+     border-radius: 100%;
+}
+.player{
+    background-color: white;
+    margin: 2%;
+    width: 98%;
+    height: 2vh;
+    border-radius: 30px;
+    position: relative;
+}
+.player .circle{
+    background-color: rgb(192, 7, 7);
+    height: 2vh;
+    width: 1vw;
+    border-radius: 100%;
+    position: absolute;
+    cursor: pointer;
+}
+.btns{
+    margin: 10px 0;
+}
+.btns button{
+    padding: 6px;
+    font-size: larger;
+    margin: 10px;
+    cursor: pointer;
+    color: white;
+    border-radius: 10px;
+    background-color: black;
+}
+button:hover{
+    background-color: rgb(39, 38, 38);
+}
